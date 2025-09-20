@@ -79,3 +79,6 @@ backend/
 - Input validation and sanitization
 - CORS configuration
 - Environment variable protection
+
+# start project
+- npm start
